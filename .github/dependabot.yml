@@ -1,0 +1,12 @@
+
+# Seguranca: o GitHub verifica toda semana se as dependencias tem vulnerabilidades
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/servico-pedidos"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
