@@ -39,6 +39,7 @@ CARDAPIO = {
     "byte-vegano": 32.90,
     "batata-binaria": 12.90,
     "refri-cloud": 8.90,
+    "milkshake-quantico": 15.90,
 }
 
 STATUS_VALIDOS = ["RECEBIDO", "EM_PREPARO", "PRONTO", "ENTREGUE", "CANCELADO"]
