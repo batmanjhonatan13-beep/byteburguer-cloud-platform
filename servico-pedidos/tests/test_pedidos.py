@@ -125,5 +125,7 @@ def test_robo_liberado_no_horario():
     assert resposta.status_code == 200
     assert resposta.get_json()["status"] == "EM_PREPARO"
 
+
 def test_milkshake_no_cardapio():
     assert calcular_total([{"produto": "milkshake-quantico", "quantidade": 2}]) == 31.80
+    
