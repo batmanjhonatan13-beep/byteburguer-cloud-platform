@@ -17,7 +17,7 @@ jobs:
         working-directory: servico-pedidos
     steps:
       - name: Baixar o codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Instalar Python 3.12
         uses: actions/setup-python@v5
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: qualidade-e-testes
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -52,7 +52,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: seguranca
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Construir a imagem do container
         run: docker build -t byteburguer/pedidos:${{ github.sha }} servico-pedidos
       - name: Teste de fumaca (sobe o container e chama /health)
